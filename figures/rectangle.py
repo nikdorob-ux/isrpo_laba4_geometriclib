@@ -14,7 +14,7 @@ def area(a, b):
     return a * b 
 
 
-def perimetr(a, b):
+def perimeter(a, b):
     '''
     Вычисляет периметр прямоугольника
 

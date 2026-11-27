@@ -12,10 +12,10 @@ def area(a, h):
     Пример вызова:
         area(4,5) -> 10
     '''
-    return a * h / 2 
+        return a * h / 2 
 
 
-def perimetr(a, b, c): 
+def perimeter(a, b, c): 
         '''
     Вычисляет периметр треугольника
 
@@ -28,4 +28,4 @@ def perimetr(a, b, c):
     Пример вызова:
         perimetr(3,4,5) -> 12
     '''
-    return a + b + c 
+        return a + b + c 

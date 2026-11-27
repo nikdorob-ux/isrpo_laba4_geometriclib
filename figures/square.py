@@ -15,7 +15,7 @@ def area(a):
     return a * a
 
 
-def perimetr(a):
+def perimeter(a):
     '''
     Вычисляет периметр квадрата
 
